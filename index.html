@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeFix · 代码修改专家 | Code Modification Expert</title>
+    <meta name="description" content="专业代码修改、Bug修复、功能开发服务。">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">CodeFix</span>
+            </a>
+            <div class="nav-right">
+                <div class="lang-toggle" onclick="toggleLang()" title="切换语言">
+                    <span id="langBtn">EN</span>
+                </div>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" data-i18n="nav_services">服务</a></li>
+                <li><a href="#pricing" data-i18n="nav_pricing">定价</a></li>
+                <li><a href="#portfolio" data-i18n="nav_portfolio">案例</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero_badge">🛠️ 代码救火队 · 在线接单</div>
+            <h1>
+                <span class="gradient-text" data-i18n="hero_title_line1">你的代码有问题？</span><br>
+                <span data-i18n="hero_title_line2">我来改</span>
+            </h1>
+            <p class="hero-sub" data-i18n="hero_sub">Bug 修复 · 功能开发 · 代码重构 · 性能优化 · 技术咨询<br>24小时交付 · 不满意全额退款</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary" data-i18n="hero_cta1">💬 立即咨询</a>
+                <a href="#pricing" class="btn btn-outline" data-i18n="hero_cta2">💰 查看定价</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">50+</span><span class="stat-label" data-i18n="stat_projects">项目完成</span></div>
+                <div class="stat"><span class="stat-num">98%</span><span class="stat-label" data-i18n="stat_satisfaction">客户满意</span></div>
+                <div class="stat"><span class="stat-num">&lt;24h</span><span class="stat-label" data-i18n="stat_delivery">平均交付</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services_title">我能做什么</h2>
+            <p class="section-sub" data-i18n="services_sub">从修一个小Bug到搭一整个项目，我都接</p>
+            <div class="services-grid">
+                <div class="service-card"><div class="service-icon">🐛</div><h3 data-i18n="s1_title">Bug 修复</h3><p data-i18n="s1_desc">任何语言、任何框架的 Bug，找到根因并修好，附带解释</p></div>
+                <div class="service-card"><div class="service-icon">✨</div><h3 data-i18n="s2_title">功能开发</h3><p data-i18n="s2_desc">按需求开发新功能，从接口到前端一条龙，质量有保障</p></div>
+                <div class="service-card"><div class="service-icon">🔧</div><h3 data-i18n="s3_title">代码重构</h3><p data-i18n="s3_desc">祖传代码太烂？帮你重构得清晰可维护，不改业务逻辑</p></div>
+                <div class="service-card"><div class="service-icon">🚀</div><h3 data-i18n="s4_title">性能优化</h3><p data-i18n="s4_desc">页面加载慢、接口响应久？给你优化到飞起</p></div>
+                <div class="service-card"><div class="service-icon">🤖</div><h3 data-i18n="s5_title">AI 集成</h3><p data-i18n="s5_desc">接入 ChatGPT/Claude API，给你的产品加上 AI 能力</p></div>
+                <div class="service-card"><div class="service-icon">📚</div><h3 data-i18n="s6_title">Code Review</h3><p data-i18n="s6_desc">代码审查 + 改进建议，相当于多了一个高级开发帮你把关</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title" data-i18n="pricing_title">定价透明</h2>
+            <p class="section-sub" data-i18n="pricing_sub">按需定价，先报价后开工，不坑不骗</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header"><h3 data-i18n="plan1_name">快速修复</h3><div class="price"><span class="currency">¥</span>99<span class="period" data-i18n="plan1_period">起</span></div></div>
+                    <ul class="pricing-features">
+                        <li data-i18n="plan1_f1">✅ 单个 Bug 修复</li>
+                        <li data-i18n="plan1_f2">✅ 1小时响应</li>
+                        <li data-i18n="plan1_f3">✅ 4小时交付</li>
+                        <li data-i18n="plan1_f4">✅ 附问题分析报告</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full" data-i18n="plan1_cta">选这个</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge" data-i18n="plan2_badge">最受欢迎</div>
+                    <div class="pricing-header"><h3 data-i18n="plan2_name">功能开发</h3><div class="price"><span class="currency">¥</span>299<span class="period" data-i18n="plan2_period">起</span></div></div>
+                    <ul class="pricing-features">
+                        <li data-i18n="plan2_f1">✅ 新功能/模块开发</li>
+                        <li data-i18n="plan2_f2">✅ 12小时响应</li>
+                        <li data-i18n="plan2_f3">✅ 24-48小时交付</li>
+                        <li data-i18n="plan2_f4">✅ 含测试 + 文档</li>
+                        <li data-i18n="plan2_f5">✅ 1周免费维护</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full" data-i18n="plan2_cta">选这个</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header"><h3 data-i18n="plan3_name">整包项目</h3><div class="price"><span class="currency">¥</span>999<span class="period" data-i18n="plan3_period">起</span></div></div>
+                    <ul class="pricing-features">
+                        <li data-i18n="plan3_f1">✅ 完整项目开发</li>
+                        <li data-i18n="plan3_f2">✅ 需求分析 + 架构设计</li>
+                        <li data-i18n="plan3_f3">✅ 全栈开发 + 部署</li>
+                        <li data-i18n="plan3_f4">✅ 完整文档 + 源码交付</li>
+                        <li data-i18n="plan3_f5">✅ 30天免费维护</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full" data-i18n="plan3_cta">选这个</a>
+                </div>
+            </div>
+            <p class="pricing-note" data-i18n="pricing_note">💡 以上为基础参考价，实际按需求复杂度评估。量大从优，长期合作可谈月费。</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="portfolio_title">实战案例</h2>
+            <p class="section-sub" data-i18n="portfolio_sub">部分已完成项目展示（可提供源码验证）</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-tag">Python</div>
+                    <h3 data-i18n="port1_title">数据爬虫 + 分析系统</h3>
+                    <p data-i18n="port1_desc">为某电商客户开发竞品价格监控爬虫，每日抓取10万+商品数据，自动生成价格分析报表</p>
+                    <div class="portfolio-meta"><span>⏱ 3天交付</span><span>💰 ¥2,000</span></div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-tag">JavaScript</div>
+                    <h3 data-i18n="port2_title">Chrome 插件开发</h3>
+                    <p data-i18n="port2_desc">开发一键保存网页截图 + 自动标注的浏览器插件，上架 Chrome Web Store</p>
+                    <div class="portfolio-meta"><span>⏱ 5天交付</span><span>💰 ¥3,500</span></div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-tag">React + Node</div>
+                    <h3 data-i18n="port3_title">后台管理系统</h3>
+                    <p data-i18n="port3_desc">为初创团队搭建包含用户管理、权限控制、数据看板的完整后台系统</p>
+                    <div class="portfolio-meta"><span>⏱ 7天交付</span><span>💰 ¥5,000</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact_title">找我干活</h2>
+            <p class="section-sub" data-i18n="contact_sub">留下你的需求和联系方式，我第一时间回复</p>
+            <div class="contact-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name" data-i18n="form_name">你的名字</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email" data-i18n="form_email">联系方式（微信/邮箱）</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected data-i18n="form_select_default">选择服务类型</option>
+                            <option value="bug" data-i18n="form_select_bug">Bug 修复</option>
+                            <option value="feature" data-i18n="form_select_feature">功能开发</option>
+                            <option value="refactor" data-i18n="form_select_refactor">代码重构</option>
+                            <option value="perf" data-i18n="form_select_perf">性能优化</option>
+                            <option value="project" data-i18n="form_select_project">整包项目</option>
+                            <option value="other" data-i18n="form_select_other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="description" name="description" rows="5" required placeholder=" "></textarea>
+                        <label for="description" data-i18n="form_desc">详细描述你的需求</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">💬 发送咨询</button>
+                    <p class="form-note" data-i18n="form_note">提交后1小时内回复报价，不收费不强制</p>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item"><span class="contact-icon">💬</span><div><strong data-i18n="contact_wechat_label">微信</strong><span class="contact-value">ScorpioC06</span><div class="wechat-qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=wechat://ScorpioC06" alt="WeChat QR" style="width:140px;border-radius:8px;margin-top:8px;border:2px solid rgba(255,255,255,0.1);"><span style="display:block;font-size:12px;color:#8888a0;margin-top:4px;">扫码加微信 / Scan to add</span></div></div></div>
+                    <div class="contact-item"><span class="contact-icon">📧</span><div><strong>Email</strong><span class="contact-value">你的邮箱@example.com</span></div></div>
+                    <div class="contact-item"><span class="contact-icon">⏱</span><div><strong data-i18n="contact_response_label">响应时间</strong><span class="contact-value" data-i18n="contact_response_value">1小时内回复</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer_text">© 2026 CodeFix · 代码有问题？找我就对了 🚀</p>
+            <p class="footer-tech" data-i18n="footer_tech">本站由 AI 全程搭建 · 你的下一个项目也可以</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
